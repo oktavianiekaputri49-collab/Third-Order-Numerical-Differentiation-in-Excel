@@ -1,0 +1,72 @@
+Third-Order Numerical Differentiation in Excel
+Overview
+This project demonstrates the implementation of **third-order numerical differentiation** using **Microsoft Excel**. Two finite difference methods are applied to approximate the third derivative of a mathematical function and evaluate their accuracy through relative error analysis.
+
+The analyzed function is:
+\[f(x)=x^2\ln(x)+x\]
+The numerical approximations are compared with the analytical solution to identify the method that provides the highest accuracy.
+
+Objectives
+- Implement third-order numerical differentiation using Microsoft Excel.
+- Compare the accuracy of different finite difference methods.
+- Calculate approximation errors.
+- Visualize the function and compare method performance.
+
+Methods
+The following numerical differentiation methods are implemented:
+- Forward Difference O(h)
+- Central Difference O(h²)
+
+Results
+| Method | Approximation | Relative Error |
+|---------|--------------:|---------------:|
+| Forward Difference O(h) | 0.8421985982 | 3.147% |
+| Central Difference O(h²) | **0.8697708078** | **0.024%** |
+The comparison shows that the **Central Difference O(h²)** method provides a much smaller relative error than the Forward Difference O(h) method, resulting in a more accurate approximation of the third derivative.
+
+Visualizations
+This project includes:
+- Function graph
+- Numerical approximation results
+- Error comparison chart
+- Relative error analysis
+
+Tools
+- Microsoft Excel
+- Numerical Methods
+- Finite Difference Method
+- Error Analysis
+- Data Visualization
+
+Repository Structure
+```
+├── Third_Order_Numerical_Differentiation.xlsx
+├── README.md
+└── images/
+    ├── function_graph.png
+    └── error_comparison.png
+```
+
+Key Findings
+- Central Difference O(h²) produced the smallest approximation error (**0.024%**).
+- Forward Difference O(h) generated a higher relative error (**3.147%**).
+- Higher-order finite difference methods can significantly improve numerical approximation accuracy.
+- Microsoft Excel can effectively perform numerical differentiation and error analysis without requiring programming languages.
+
+Skills Demonstrated
+- Numerical Analysis
+- Microsoft Excel
+- Finite Difference Methods
+- Error Analysis
+- Mathematical Modeling
+- Data Visualization
+- Spreadsheet Modeling
+- Problem Solving
+
+Author
+Oktaviani Putri
+
+Statistics Undergraduate Student
+Aspiring Data Analyst
+
+If you find this project useful, please consider giving this repository a ⭐.
